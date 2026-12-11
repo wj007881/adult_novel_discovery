@@ -2,6 +2,8 @@
 
 纯文件存档的成人中文互动小说技能（18+）。每开一局生成一个 Markdown 档案，记录故事背景、人物外貌数值、关系、状态和进度。没有脚本、没有运行时依赖，桌面端和手机端的 DSH 都能直接用，也能装进其他支持 SKILL.md 的客户端。
 
+仓库叫 `adult_novel_discovery`，技能目录名必须是 `adult-tension-local`——下面的 clone 命令已经用第二个参数指定了目标目录名，照抄即可。
+
 ## 它做什么
 
 - 开局时新建 `adult-tension-saves/局-<时间>-<局名>.md`，一局一个文件，永不覆盖
@@ -18,7 +20,7 @@
 ### DSH 桌面端
 
 ```
-git clone https://github.com/<you>/adult-tension-local.git "$env:USERPROFILE\.dsh\skills\adult-tension-local"
+git clone https://github.com/wj007881/adult_novel_discovery.git "$env:USERPROFILE\.dsh\skills\adult-tension-local"
 ```
 
 ### DSH 安卓端
@@ -28,7 +30,7 @@ git clone https://github.com/<you>/adult-tension-local.git "$env:USERPROFILE\.ds
 ### Claude Code
 
 ```
-git clone https://github.com/<you>/adult-tension-local.git "$env:USERPROFILE\.claude\skills\adult-tension-local"
+git clone https://github.com/wj007881/adult_novel_discovery.git "$env:USERPROFILE\.claude\skills\adult-tension-local"
 ```
 
 ### Codex / 其他 SKILL.md 客户端
