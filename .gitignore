@@ -1,0 +1,11 @@
+# 本地存档，绝不提交
+adult-tension-saves/
+adult-tension-local.zip
+*.zip
+
+# 编辑器与系统
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
